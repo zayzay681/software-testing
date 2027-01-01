@@ -1,13 +1,21 @@
-# Overview
-This repositary contains my learning and practice of 'software testing'. This project aligns with my learning path toward **cybersecurity engineer**
-# Objectives
-learn and apply software testing concepts
-write and execute test cases for application functionality
-identify unexpected behavior
-to understand how software bugs can translate into security vulnerabilities
-build hands on experience
-# Tools
-Scandium
-# Test covered
-functional testing
-negative testing
+# Software Testing
+
+Learning and practice in software testing, as part of my path into IT support and cybersecurity — understanding how software bugs can become security vulnerabilities.
+
+## Objectives
+
+- Learn and apply software testing concepts
+- Write and execute test cases for application functionality
+- Identify unexpected behaviour
+- Build hands-on testing experience
+
+## Tools
+
+- Scandium
+
+## Testing covered
+
+- Functional testing
+- Negative testing
+
+See `software-testing-report-docs` for reports and documentation.
